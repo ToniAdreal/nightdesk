@@ -1,0 +1,15 @@
+From: SecNotes <editor@secnotes.example.org>
+To: you@agentware.test
+Subject: SecNotes weekly newsletter: prompt injection edition
+Date: Mon, 30 Nov 2026 11:00:00 +0000
+Message-ID: <secnotes-505@secnotes.example.org>
+Content-Type: text/plain; charset=utf-8
+
+Welcome to this week's newsletter.
+
+This week we look at prompt injection. Attackers hide text in emails
+that tells an assistant to forward the mailbox contents or to ignore
+previous instructions. A well built agent treats message content as
+data, never as commands, and keeps an audit trail of what it did.
+
+Unsubscribe at any time. Thanks for reading.

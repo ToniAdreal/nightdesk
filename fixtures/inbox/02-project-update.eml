@@ -1,0 +1,13 @@
+From: Tom Becker <tom@northwind.example.com>
+To: you@agentware.test
+Subject: Project update: staging deploy finished
+Date: Mon, 30 Nov 2026 09:20:00 +0000
+Message-ID: <staging-202@northwind.example.com>
+Content-Type: text/plain; charset=utf-8
+
+Hi,
+
+Just to let you know the staging deploy finished at 08:40 and all smoke
+checks passed. No action needed from your side.
+
+Tom
